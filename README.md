@@ -1,169 +1,153 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Shivansh Khandelwal
-============================================================================================================================================
+<div align="center">
+<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
+</div>  
+  
 
-AI Engineer | NLP • RAG • Agentic AI | LangChain & Hugging Face
----------------------------------------------------------------
+### <div align="center">🚀 About Me
 
-I’m an AI Engineer and Machine Learning Developer with strong hands-on experience in Machine Learning, Deep Learning, Natural Language Processing (NLP), and Generative AI. I am currently a final-year B.Tech student specializing in Data Science at Medi-Caps University, deeply passionate about building intelligent, scalable, and real-world AI systems.
+I am an AI/ML Developer & Engineer with strong hands-on experience in Machine Learning, Deep Learning, NLP, and Generative AI. I specialize in building end-to-end ML pipelines, LLM-powered applications, and production-ready AI systems that solve real-world problems.
 
-My work focuses on end-to-end AI development — from data preprocessing and model training to deployment and real-world integration. I enjoy translating complex problems into effective AI-driven solutions using modern ML frameworks and LLM-based architectures.
+🎓 B.Tech (Data Science) @ Medi-Caps University (2023–2026)
 
-🧠 Areas of Expertise
+🧠 Passionate about LLMs, RAG, Agentic AI & Multimodal Systems
 
-🔹 Machine Learning & ML Engineering
+🛠️ Strong focus on scalability, performance & clean architecture</div>  
+  
+
+- 🔭 I’m currently working on [Github Profilinator]
+🔭 I’m currently working on building end-to-end AI/ML systems, focusing on Generative AI, LLM-powered applications, and Retrieval-Augmented Generation (RAG) for real-world use cases.
+  
+  
 
-Designing and implementing end-to-end ML pipelines
+- 🌱 I’m currently learning 🌱 I’m currently learning advanced Generative AI, LLM fine-tuning, RAG pipelines, and MLOps to build scalable and reliable AI systems.
+  
+  
 
-Supervised & unsupervised learning: regression, classification, clustering
+- 💬 Ask me about anything related to:
 
-Feature engineering, model evaluation, and performance optimization
+• Machine Learning fundamentals (regression, classification, clustering, bias–variance tradeoff, feature engineering, model evaluation)  
+• Deep Learning architectures including CNNs, RNNs, LSTMs, Transformers, U-Net, and transformer-based vision models  
+• Natural Language Processing (NLP): text preprocessing, embeddings, semantic search, sentiment analysis, and sequence-to-sequence models  
+• Generative AI & Large Language Models (LLMs): prompt engineering, fine-tuning, attention mechanisms, and transformer internals  
+• Retrieval-Augmented Generation (RAG): vector databases, embedding strategies, document indexing, ranking, and evaluation metrics (MRR, Recall@K, NDCG)  
+• Agentic AI systems using LangChain & LangGraph, including tool calling, memory management, and multi-step reasoning workflows  
+• Healthcare AI & Medical ML: diagnosis assistants, medical image segmentation (U-Net, TransUNet), and ethical AI considerations  
+• Multimodal AI: combining text, image, and document-based retrieval for intelligent systems  
+• End-to-end ML engineering: data pipelines, model training, API deployment (FastAPI/Flask), and scalability considerations  
+• Generative systems: diffusion models, text-to-video generation, and creative AI applications  
+  
+  
 
-Tools: Python, NumPy, Pandas, Scikit-learn, XGBoost, SQL
+- ⚡ Fun fact: I use tabs over spaces  
+  
 
-🔹 Deep Learning
+<br/>  
 
-Hands-on experience with CNNs, RNNs, LSTMs, Autoencoders, Transformers
 
-Applications in computer vision, NLP, time-series forecasting
+## My Skill Set  
+<table><tr><td valign="top" width="33%">
 
-Frameworks: TensorFlow, Keras, PyTorch (active usage)
 
-🔹 Generative AI & Large Language Models (LLMs)
 
-Prompt engineering: zero-shot, few-shot, chain-of-thought
+### Frontend  
+<div align="center">  
+<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
+<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
+<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
+<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
+<a href="https://www.r-project.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/r.svg" alt="R" height="50" /></a>  
+<a href="https://flask.palletsprojects.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flask.png" alt="Flask" height="50" /></a>  
+</div>
 
-Building LLM-powered applications using:
+</td><td valign="top" width="33%">
 
-Hugging Face Transformers
 
-LangChain & LangGraph
 
-Google Gemini APIs
+### Backend  
+<div align="center">  
+<a href="https://www.cplusplus.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>  
+<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
+<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
+<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
+<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
+<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
+<a href="https://redux.js.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redux-original.svg" alt="Redux" height="50" /></a>  
+<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" /></a>  
+<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
+<a href="https://powerbi.microsoft.com/en-us/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/powerbi.png" alt="Power Bi" height="50" /></a>  
+<a href="https://www.tableau.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tableau.svg" alt="Tableau" height="50" /></a>  
+<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
+<a href="https://pytorch.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/pytorch-icon.svg" alt="pytorch" height="50" /></a>  
+<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
+<a href="https://flask.palletsprojects.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flask.png" alt="Flask" height="50" /></a>  
+<a href="https://www.r-project.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/r.svg" alt="R" height="50" /></a>  
+<a href="https://keras.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/keras.png" alt="Keras" height="50" /></a>  
+<a href="https://www.tensorflow.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tensorflow-icon.svg" alt="TensorFlow" height="50" /></a>  
+<a href="https://www.tailwindcss.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/tailwindcss.svg" alt="Tailwind CSS" height="50" /></a>  
+</div>
 
-Implementing Retrieval-Augmented Generation (RAG) with vector databases
+</td><td valign="top" width="33%">
 
-Exploring Agentic AI systems with tool calling and memory
 
-🚀 Featured Projects
 
-🤖 Lang-Bot – Intelligent Multi-Modal AI Assistant
+### DevOps  
+<div align="center">  
+<a href="https://aws.amazon.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="50" /></a>  
+<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
+</div>
 
-Built using LangChain, LangGraph, Google Gemini, ChromaDB
+</td></tr></table>  
 
-Implements RAG, persistent memory, and tool-augmented reasoning
+<br/>  
 
-Supports document upload, contextual Q&A, web search, and analytics
 
-Deployed with a modern Streamlit interface
+## Connect with me  
+<div align="center">
+<a href="https://github.com/https://github.com/shivanshkhandelwal07" target="_blank">
+<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
+</a>
+<a href="https://linkedin.com/in/www.linkedin.com/in/shivansh-khandelwal-209649246" target="_blank">
+<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
+</a>
+<a href="https://www.kaggle.com/https://www.kaggle.com/shivanshkhandelwal07" target="_blank">
+<img src=https://img.shields.io/badge/kaggle-%2344BAE8.svg?&style=for-the-badge&logo=kaggle&logoColor=white alt=kaggle style="margin-bottom: 5px;" />
+</a>  
+</div>  
+  
 
-📄 Multi-Document Retrieval & Semantic Search System
+<br/>  
 
-Designed complete information retrieval pipelines
 
-Implemented TF-IDF, BM25, dense embeddings, vector search
+## Github Stats  
+<img src="https://github-readme-stats.vercel.app/api?username=https://github.com/shivanshkhandelwal07&show_icons=true&count_private=true&hide_border=true" align="left" />  
 
-Evaluated performance using MRR, Recall@K, NDCG
+<br/>  
 
-Explored multimodal retrieval using CLIP-like architectures
 
-🏥 Healthcare Diagnosis Assistant (Agentic AI)
+## Recent Blog Posts  
+  
 
-AI-powered medical assistant for symptom analysis and clinical support
+<br/>  
 
-Integrated LLMs, NLP, medical knowledge retrieval
+<div align="center"><img src="https://rishavanand.github.io/static/images/spotify-readme-example.svg" /></div>  
 
-Focused on ethical AI, reliability, and data privacy awareness
+<br/>  
 
-🎥 Text-to-Video Generation System
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=rishavanand&&style=flat-square" align="center" />
+</div>  
+  
 
-Built using generative diffusion models
+<br/>  
 
-Converts natural language prompts into coherent video sequences
+<div align="center">
+            <a href="https://www.buymeacoffee.com/rishavanand" target="_blank" style="display: inline-block;">
+                <img
+                    src="https://img.shields.io/badge/Donate-Buy%20Me%20A%20Coffee-orange.svg?style=flat-square&logo=buymeacoffee" 
+                    align="center"
+                />
+            </a></div>
+<br />
 
-Explored multimodal learning, model optimization, and inference pipelines
-
-🧠 Medical Image Segmentation System
-
-Developed CNN & Transformer-based models (U-Net, TransUNet)
-
-Achieved accurate pixel-level segmentation for medical imaging
-
-Evaluated using DICE & IoU metrics
-
-🛠️ Tech Stack
-
-Languages:
-
-Python, SQL, R, Java, C/C++, JavaScript
-
-ML & AI:
-
-Scikit-learn, TensorFlow, PyTorch, Hugging Face, LangChain, LangGraph
-
-Web & Deployment:
-
-Flask, FastAPI, Streamlit, HTML, CSS, Tailwind, Bootstrap
-
-Data & Visualization:
-
-Power BI, Tableau, Matplotlib, EDA
-
-Core CS:
-
-Data Structures & Algorithms, OOP, DBMS
-
-🎓 Experience & Learning Journey
-
-Data Science Intern – Wayspire Ed-Tech (with IIT Delhi collaboration)
-
-IT Trainee – AKSOFT (Web & UI/UX Development)
-
-Industrial Training – IT Geeks Technologies
-
-Active participant in hackathons and AI-focused competitions
-
-These experiences strengthened my ability to work on real-world projects, collaborate in teams, and deliver production-oriented solutions.
-
-🎯 Career Goals
-
-I am actively seeking opportunities in:
-
-Machine Learning Engineering
-
-AI / Deep Learning Engineering
-
-Generative AI & LLM Development
-
-Applied AI Research (NLP, Vision, Multimodal AI)
-
-I am particularly excited about working with AI startups, research labs, and R&D teams pushing the boundaries of intelligent and ethical AI systems.
-
-📫 Let’s Connect
-
-LinkedIn: linkedin.com/in/shivansh-khandelwal-209649246
-
-GitHub: github.com/shivanshkhandelwal07
-
-* 🌍  I'm based in Indore, Madhya Pradesh, India
-* ✉️  You can contact me at [shivanshkhandelwal0555@gmail.com](mailto:shivanshkhandelwal0555@gmail.com)
-
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rlang-colored.svg" alt="rlang" title="rlang" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://www.sublimetext.com/index2" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" title="Firebase" width="36" height="36" /></a><a href="https://flask.palletsprojects.com/en/3.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored-dark.svg" alt="Flask" title="Flask" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored-dark.svg" alt="Amazon Web Services" title="Amazon Web Services" width="36" height="36" /></a><a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/huggingface-colored-dark.svg" alt="Hugging Face" title="Hugging Face" width="36" height="36" /></a><a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" alt="TensorFlow" title="TensorFlow" width="36" height="36" /></a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" alt="PyTorch" title="PyTorch" width="36" height="36" /></a>
-</p>
-
-### Socials
-
-<p align="left"> <a href="https://www.github.com/https://github.com/shivanshkhandelwal07" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/www.linkedin.com/in/shivansh-khandelwal-209649246" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a> <a href="https://discord.com/users/shivanshkhandelwal_40686" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" alt="Discord" title="Discord" /> </picture> </a></p>
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/https://github.com/shivanshkhandelwal07"><img src="https://github-readme-stats.vercel.app/api?username=https://github.com/shivanshkhandelwal07&show_icons=true&hide=&count_private=true&title_color=ffffff&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="https://github.com/shivanshkhandelwal07's GitHub stats" /></a>
-
-<a href="http://www.github.com/https://github.com/shivanshkhandelwal07"><img src="https://github-readme-streak-stats.herokuapp.com/?user=https://github.com/shivanshkhandelwal07&stroke=ffffff&background=1c1917&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/https://github.com/shivanshkhandelwal07" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=https://github.com/shivanshkhandelwal07&langs_count=10&title_color=ffffff&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
-
-<b>Top Repositories</b>
-
-<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
+----
+<div align="center">Generated using <a href="https://profilinator.rishav.dev/" target="_blank">Github Profilinator</a></div>
